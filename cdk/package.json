@@ -1,0 +1,22 @@
+{
+  "name": "scoring-fanout-cdk",
+  "version": "0.1.0",
+  "bin": {
+    "scoring-fanout-cdk": "bin/app.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "echo \"(no cdk tests)\"",
+    "cdk": "cdk"
+  },
+  "devDependencies": {
+    "aws-cdk": "2.179.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.179.0",
+    "constructs": "^10.3.0"
+  }
+}
